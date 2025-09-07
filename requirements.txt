@@ -1,13 +1,6 @@
 fastapi
 uvicorn
-pydantic
-pandas
-numpy
-scikit-learn
-streamlit
 joblib
-mlflow
-stackapi
-matplotlib
-wordcloud
-seaborn
+scikit-learn
+pydantic
+streamlit
