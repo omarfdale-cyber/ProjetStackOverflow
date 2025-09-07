@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/e91be9808ca54ac7ab9247a2162eb6da/artifacts
+end_time: 1756720593986
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: e91be9808ca54ac7ab9247a2162eb6da
+run_name: shivering-hound-975
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756720583094
+status: 3
+tags: []
+user_id: omarf

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/6e3cadaecb8c46d89e0855d5e3efbecc/artifacts
+end_time: 1757259630210
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 6e3cadaecb8c46d89e0855d5e3efbecc
+run_name: Logistic_Multilabel_Fast_Fixed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757259572806
+status: 4
+tags: []
+user_id: omarf

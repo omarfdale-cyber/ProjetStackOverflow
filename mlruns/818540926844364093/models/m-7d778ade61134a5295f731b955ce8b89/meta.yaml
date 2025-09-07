@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/models/m-7d778ade61134a5295f731b955ce8b89/artifacts
+creation_timestamp: 1757260257187
+experiment_id: '818540926844364093'
+last_updated_timestamp: 1757260272667
+model_id: m-7d778ade61134a5295f731b955ce8b89
+model_type: null
+name: logistic_model
+source_run_id: 0b511eda3a2c4123ae6ef8a31e047aad
+status: 2
+status_message: null

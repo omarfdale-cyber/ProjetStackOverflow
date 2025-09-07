@@ -1,0 +1,14 @@
+artifact_path: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/models/m-bc91a75eadcc4653894354cef6313d9b/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.1
+mlflow_version: 3.3.1
+model_id: m-bc91a75eadcc4653894354cef6313d9b
+model_size_bytes: 336845
+model_uuid: m-bc91a75eadcc4653894354cef6313d9b
+prompts: null
+run_id: 197f88ead3804ffb9eaf49472fbb9d17
+utc_time_created: '2025-08-23 21:19:12.102551'

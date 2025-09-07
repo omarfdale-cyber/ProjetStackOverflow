@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/36b52b26b0b447089098cf2f07811204/artifacts
+end_time: 1755988774284
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 36b52b26b0b447089098cf2f07811204
+run_name: polite-whale-11
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755988769222
+status: 3
+tags: []
+user_id: omarf

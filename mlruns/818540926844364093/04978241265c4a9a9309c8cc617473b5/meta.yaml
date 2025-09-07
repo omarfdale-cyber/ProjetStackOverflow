@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/04978241265c4a9a9309c8cc617473b5/artifacts
+end_time: 1755983923520
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 04978241265c4a9a9309c8cc617473b5
+run_name: sneaky-ape-204
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755983768864
+status: 4
+tags: []
+user_id: omarf

@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/models/m-bc91a75eadcc4653894354cef6313d9b/artifacts
+creation_timestamp: 1755983952037
+experiment_id: '818540926844364093'
+last_updated_timestamp: 1755983957687
+model_id: m-bc91a75eadcc4653894354cef6313d9b
+model_type: null
+name: vectorizer
+source_run_id: 197f88ead3804ffb9eaf49472fbb9d17
+status: 2
+status_message: null

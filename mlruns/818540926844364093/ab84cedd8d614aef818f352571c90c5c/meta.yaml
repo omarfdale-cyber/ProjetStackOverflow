@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/ab84cedd8d614aef818f352571c90c5c/artifacts
+end_time: 1757258170817
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: ab84cedd8d614aef818f352571c90c5c
+run_name: LogisticRegression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757258091506
+status: 4
+tags: []
+user_id: omarf

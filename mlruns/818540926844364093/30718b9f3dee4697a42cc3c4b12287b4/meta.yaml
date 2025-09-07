@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/30718b9f3dee4697a42cc3c4b12287b4/artifacts
+end_time: 1755983628745
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 30718b9f3dee4697a42cc3c4b12287b4
+run_name: able-moose-763
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755983226747
+status: 4
+tags: []
+user_id: omarf

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/0b511eda3a2c4123ae6ef8a31e047aad/artifacts
+end_time: 1757260272682
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 0b511eda3a2c4123ae6ef8a31e047aad
+run_name: Logistic_QuickTrain
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757260233278
+status: 3
+tags: []
+user_id: omarf

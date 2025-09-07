@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/9c6864192b8e4e6ab73e27f38146e26b/artifacts
+end_time: 1755987964740
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 9c6864192b8e4e6ab73e27f38146e26b
+run_name: clean-calf-944
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755987959707
+status: 3
+tags: []
+user_id: omarf

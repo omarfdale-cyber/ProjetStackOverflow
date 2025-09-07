@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/omarf/Projet_5/mlruns/818540926844364093/5e9f1e989db940c484da059c6d6fa008/artifacts
+end_time: 1757259132589
+entry_point_name: ''
+experiment_id: '818540926844364093'
+lifecycle_stage: active
+run_id: 5e9f1e989db940c484da059c6d6fa008
+run_name: RandomForest_TFIDF_1000
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757259047533
+status: 4
+tags: []
+user_id: omarf
